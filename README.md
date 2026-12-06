@@ -362,9 +362,16 @@ without searching through desktop icons, folders, start menus, or bookmarks.
 
 # License
 
-TBD
+MPL - 2.0
 
 ---
+
+# Third-Party Components
+
+WorkflowOS uses PySide6 (Qt for Python),
+which is licensed separately under LGPL/commercial terms.
+
+See the Qt documentation for details.
 
 # Project Motto
 
